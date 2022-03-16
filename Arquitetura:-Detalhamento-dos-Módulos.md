@@ -17,6 +17,10 @@ Os módulos da camada Lógica correspondem às principais classes de dados do pr
 
 A camada de Dados é bem mais atômica que as outras duas. Embora o banco de dados esteja dividido de forma similar à da camada Lógica, toda a comunicação com este por uma api através do backend.
 
+### Padrões de Projetos
+
+A interface da camada de visualização podemos ter dois tipos de usuários os técnicos e clienetes, então usaremos o factory method para gerar essas classes referentes aos usuários.
+
 ## Detalhes da Implementação
 ### Diagrama Geral
 
@@ -28,4 +32,4 @@ Conforme explicado na página da Visão Geral, a aplicação é dividida em trê
 
 ### Navegação
 
-### Produtos e Contas
+### Contas 
