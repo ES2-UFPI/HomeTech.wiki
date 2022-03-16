@@ -1,9 +1,30 @@
 # Definição TecnológicaDefinição Tecnológica
 
-Tendo em vista que o projeto se trata de uma aplicação mobile, a linguagem escolhida para ser utilizada é JavaScript/typeScript. A estrutura das páginas segue o padrão HTML e suas estilizações são definidas usando CSS.
+ <table>
+  <tr>
+    <th></th>
+    <th>Tecnologia</th>
+    <th>Linguagem</th>
+  </tr>
+  <tr>
+    <td>Cliente</td>
+    <td>React native</td>
+    <td>JavaScript</td>
+  </tr>
+  <tr>
+    <td>API</td>
+    <td>Express</td>
+    <td>JavaScript/TypeScript</td>
+  </tr>
+  <tr>
+   <th> Banco de Dados</th>
+   <th> MongoDB</th>
+   <th> NoSql </th>
+  </tr>
+</table> 
 
-Para tornar o desenvolvimento mais fluido, o framework React native é utilizado por toda a aplicação e é a partir dele que são geradas todas as páginas e componentes da interface. O React native geralmente é utilizado em conjunto com o JSX, uma extensão de sintaxe para o JavaScript que permite incorporar elementos HTML à linguagem. Dessa forma, em vez de separar os elementos por tecnologia (HTML e JavaScript), pode-se separá-los pela área em que atuam. Esse projeto também faz o uso de JSX.
+Podemos definir também outras techs e serviços que iremos utilizar para desenvolver e implantar:
 
-No que tange ao back-end da aplicação, mongodb, foi escolhido como o responsável pela persistência dos dados. vamos usar nodejs(JavaScript/TypeScript) para criar o backend totalmente do zero. destacando que usaremos mongo atlas, que é um cluster em nuvem para o desenvolvimento do backend.
-
-Por fim, para o deploy, é utilizado o <a href="https://pages.github.com/">GitHub Pages</a>.
+* Visual Studi Code: editor de código-fonte
+* Heroku: servidor para implantação da API;
+* expo: Rodar código mobile;
