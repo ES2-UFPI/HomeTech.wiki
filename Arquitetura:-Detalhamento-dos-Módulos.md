@@ -20,16 +20,3 @@ A camada de Dados é bem mais atômica que as outras duas. Embora o banco de dad
 ### Padrões de Projetos
 
 A interface da camada de visualização podemos ter dois tipos de usuários os técnicos e clienetes, então usaremos o factory method para gerar essas classes referentes aos usuários.
-
-## Detalhes da Implementação
-### Diagrama Geral
-
-Conforme explicado na página da Visão Geral, a aplicação é dividida em três camadas principais: Camada de Visualização, Camada da Lógica e Camada de Dados. No diagrama acima a Camada da Lógica encontra-se na parte direita, envolta por uma elipse amarela, enquanto que a Camada de Dados é representada pela classe de cor laranja, Firebase.js, no centro e na parte esquerda se encontra a Camada de Visualização.
-
-### Diagrama da Camada da Lógica
-
-### Diagrama da Camada de Visualização
-
-### Navegação
-
-### Contas 
