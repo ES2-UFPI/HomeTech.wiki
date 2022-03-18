@@ -1,4 +1,3 @@
-# Definição TecnológicaDefinição Tecnológica
 
  <table>
   <tr>
