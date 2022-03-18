@@ -1,4 +1,3 @@
-# Detalhamento dos Módulos
 ## Camada de Visualização
 
 A camada de Visualização é subdivida em três módulos: Navegação, Contas e localização. Todos esses módulos ficam contidos dentro de uma Visualização Principal, que acompanha o usuário para onde ele for na aplicação.
