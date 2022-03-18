@@ -1,4 +1,3 @@
-# Diagrama de implantação
 Este é o Diagrama de Implantação do HomeTech:
 
 ![img](https://cdn.discordapp.com/attachments/915620492721926177/953721449443631124/unknown.png)
