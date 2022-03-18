@@ -1,8 +1,6 @@
 # Ferramentas
-* Nodejs
-* MongoDb
-* Docker
-* React Native
+
+ <a href="https://nodejs.org/en/" target="_blank"> <img src="https://walde.co/wp-content/uploads/2016/09/nodejs_logo.png" alt="aws" width="80" height="80"/> </a>    <a href="https://docs.mongodb.com/" target="_blank"> <img src="https://propus.com.br/wp-content/uploads/2016/08/mongodb.png" alt="mongo" width="80" height="80"/> </a>  <a href="https://www.docker.com/" target="_blank"> <img src="https://www.mundodocker.com.br/wp-content/uploads/2015/06/docker_facebook_share.png" alt="mongo" width="80" height="80"/> </a>   <a href="https://reactnative.dev/" target="_blank"> <img src="https://www.pinpng.com/pngs/m/510-5100567_react-native-svg-transformer-allows-you-import-svg.png" alt="mongo" width="80" height="80"/> </a>
 
 ## Instalação das ferramentas
 
