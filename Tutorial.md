@@ -71,3 +71,12 @@ npm i mongo mongoose
 npm i -D @types/mongoose
 ```
 
+2. Rodar mongo com container via docker 
+```
+# no terminal digite
+docker pull mongo       # pegar imagem do mongo
+
+docker run --name mongo -d -p 27017:27017 -p 28017:28017 -e MONGO_INITDB_ROOT_USERNAME=admin mongo # rodar container do mongo
+
+docker ps # listar container em execução
+```
