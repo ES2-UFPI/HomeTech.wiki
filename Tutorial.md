@@ -37,16 +37,19 @@ Para instalar o nodejs use esse <a href="https://nodejs.org/en/download/"> link 
 docker pull tutum/mongodb
 
 #Criar servidor sem senha(ambiente de desenvolvimento)
-docker run -d -p 27017:27017 -p 28017:28017 -e AUTH=no tutum/mongodb
+docker run --name mongo -d -p 27017:27017 -p 28017:28017 -e MONGO_INITDB_ROOT_USERNAME=admin mongo 
 
 # com senha
-docker run -d -p 27017:27017 -p 28017:28017 -e MONGODB_PASS="mypass" tutum/mongodb
+docker run --name mongo -d -p 27017:27017 -p 28017:28017 -e MONGO_INITDB_ROOT_USERNAME=admin -e MONGODB_PASS="mypass" mongodb
 
-#ver containers
+#ver containers em execução
 docker ps -a
 
 #Iniciar container
 docker start ID_DO_Container
+
+#Parar container
+docker stop ID_DO_Container
 ```
 
 ## Rodar ambiente
@@ -69,14 +72,4 @@ npm i @types/express
 # para persistência de dados instale os modulos do mongo
 npm i mongo mongoose
 npm i -D @types/mongoose
-```
-
-2. Rodar mongo com container via docker 
-```
-# no terminal digite
-docker pull mongo       # pegar imagem do mongo
-
-docker run --name mongo -d -p 27017:27017 -p 28017:28017 -e MONGO_INITDB_ROOT_USERNAME=admin mongo # rodar container do mongo
-
-docker ps # listar container em execução
 ```
