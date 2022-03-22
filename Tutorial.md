@@ -84,3 +84,6 @@ expo init my-project # começar projeto
 expo start # iniciar projeto expo
 ```
 Acesse o link para mais informações <a href="https://reactnative.dev/docs/components-and-apis"> link </a>
+
+### Link para Tutorial em video
+<a href="#"> link </a>
