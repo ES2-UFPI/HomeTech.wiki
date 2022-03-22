@@ -73,3 +73,14 @@ npm i @types/express
 npm i mongo mongoose
 npm i -D @types/mongoose
 ```
+
+
+2. Expo 
+```
+npm install --global expo-cli #  para usar cli de comandos do expo
+
+expo init my-project # começar projeto
+
+expo start # iniciar projeto expo
+```
+Acesse o link para mais informações <a href="https://reactnative.dev/docs/components-and-apis"> link </a>
