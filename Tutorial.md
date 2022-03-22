@@ -86,4 +86,4 @@ expo start # iniciar projeto expo
 Acesse o link para mais informações <a href="https://reactnative.dev/docs/components-and-apis"> link </a>
 
 ### Link para Tutorial em video
-<a href="#"> link </a>
+<a href="https://drive.google.com/file/d/1TnmJvnMich511-sb_wxGNQ-luYo4EXVi/view"> link </a>
