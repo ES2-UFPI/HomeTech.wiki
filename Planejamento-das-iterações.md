@@ -19,3 +19,4 @@
    | Desenvolvedor e Avaliador | [Thales Abdon](https://github.com/ThalesAbdon)|
    | Desenvolvedor e Avaliador | [Jardielson Silva](https://github.com/Jardielson-s)|
    | Desenvolvedor e Avaliador | [Mikael Lopes](https://github.com/repplayy) |
+## História planejada do Sprint
