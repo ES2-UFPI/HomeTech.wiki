@@ -20,3 +20,7 @@
    | Desenvolvedor e Avaliador | [Jardielson Silva](https://github.com/Jardielson-s)|
    | Desenvolvedor e Avaliador | [Mikael Lopes](https://github.com/repplayy) |
 ## História planejada do Sprint
+   Item Backlog | Atividade| Issues | Pontos | Responsável | Finalizada |
+   |---|---|------|---------|------|----|
+   | Data de início | 24/03/2022 |Fazer todo o back end| 1 | [Thales](https://github.com/ThalesAbdon)|:black_square_button: |
+
