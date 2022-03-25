@@ -9,7 +9,7 @@
    |---|---|
    | Data de início | 24/03/2022 |
    | Data de término | 05/04/2022 |
-   | Total de pontos | 38 |
+   | Total de pontos | 29 |
    | Duração | 12 |
    | Líder | [Thales](https://github.com/ThalesAbdon) |
 
