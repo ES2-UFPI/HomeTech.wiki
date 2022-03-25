@@ -22,16 +22,10 @@
 ## História planejada do Sprint
    Item Backlog | Atividade| Issues | Pontos | Responsável | Finalizada |
    |------------|----------|--------|--------|-------------|------------|
-| PB-1: Cadastro de usuário | Implementar tela(Front-end) de escolha o tipo de usuário(cliente ou técnico) | [#1]() | 3 | [Mikael](https://github.com/repplayy)| :black_square_button: |
-| PB-1: Cadastro de usuário | Implementar Tela(Front-end) de Login cliente| [#2]() | 3 | [Mikael](https://github.com/repplayy)| :black_square_button: |
-| PB-1: Cadastro de usuário | Implementar tela(Front-end) de cadastro de Usuário(Cliente) | [#3]() | 3 | [Jardielson](https://github.com/Jardielson-s)| :black_square_button: |
-| PB-1: Cadastro de usuário | Implementar tela(Back-end) de cadastro de Usuário(Cliente) | [#4]() | 5 | [Jardielson](https://github.com/Jardielson-s)| :black_square_button: |
-| PB-1: Cadastro de usuário | Implementar tela(Front-end) de cadastro de Usuário(Técnico) | [#5]() | 3 | [Thales](https://github.com/ThalesAbdon)| :black_square_button: |
-| PB-1: Cadastro de usuário | Implementar tela(Back-end) de cadastro de Usuário(Técnico) | [#6]() | 5 | [Thales](https://github.com/ThalesAbdon)| :black_square_button: |
-| PB-1: Cadastro de usuário | Implementar Schema de Cadastro que represente Cliente(Banco de dados) | [#7]() | 5 | [Jardielson](https://github.com/Jardielson-s)| :black_square_button: |
-| PB-1: Cadastro de usuário | Implementar Schema de Cadastro que represente Técnico(Banco de dados) | [#8]() | 5 | [Thales](https://github.com/ThalesAbdon)| :black_square_button: |
-| PB-1: Listar tipos de serviços | Implementar Tela(Front-end) "Homepage" do cliente| [#9]() | 3 | [Mikael](https://github.com/repplayy)| :black_square_button: |
-| PB-2: Listar tipos de serviços | Implementar Lista(Front-end)  de serviço do "Homepage" do cliente| [#10]() | 3 | [Mikael](https://github.com/repplayy)| :black_square_button: |
+| PB-1: Tela Home Cliente | Implementar Lista de opções de serviço | [#1]() | 5 | [Mikael](https://github.com/repplayy)| :black_square_button: |
+| PB-1: Tela Home Cliente | Implementar Busca de opções de serviço| [#2]() | 8 | [Mikael](https://github.com/repplayy)| :black_square_button: |
+| PB-2: Listagem de Serviço| Implementar tela(Front-end) com a Listagem de serviços disponíveis | [#3]() | 3 | [Jardielson](https://github.com/Jardielson-s)| :black_square_button: |
+| PB-3: Formulário | Implementar tela(Back-end) do formulário de especificação do serviço(Cliente) | [#4]() | 13 | [Jardielson](https://github.com/Jardielson-s)| :black_square_button: |
 
 
 
