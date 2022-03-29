@@ -25,7 +25,7 @@
 | PB-1: Tela Home Cliente | Implementar Lista de opções de serviço | [#1]() | 5 | [Mikael](https://github.com/repplayy)| :black_square_button: |
 | PB-1: Tela Home Cliente | Implementar Busca de opções de serviço| [#2]() | 8 | [Thales](https://github.com/ThalesAbdon)| :black_square_button: |
 | PB-2: Listagem de Serviço| Implementar tela(Front-end) com a Listagem de serviços disponíveis | [#3]() | 3 | [Mikael](https://github.com/repplayy)| :black_square_button: |
-| PB-3: Formulário | Implementar tela(Back-end) do formulário de especificação do serviço(Cliente) | [#4]() | 13 | [Jardielson](https://github.com/Jardielson-s)| :black_square_button: |
+| PB-3: Formulário | Implementar tela do formulário de especificação do serviço(Cliente) | [#4]() | 13 | [Jardielson](https://github.com/Jardielson-s)| :black_square_button: |
 
 
 
