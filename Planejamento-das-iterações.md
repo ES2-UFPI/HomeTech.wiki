@@ -35,6 +35,15 @@
 [Thales Abdon](https://github.com/ThalesAbdon) | Executou com êxito suas atividades. | 1.0
 
 ## Sprint Review
+### Planejado
+* Lista de serviços: Agora é possível ver a lista de serviços disponiveis e de sub-serviços
+* Ordenar: Agora é possível ordenar a lista por ordem alfabética
+* Filtrar: É possível filtrar os serviços.
+* Tab Navagation: Agora é possível usar uma Tab navagation, melhorando assim a usabilidade do nosso app 
+* Form: Foi criado a tela de formulário para preencher informações referentes ao serviço que será solicitado.
+### Implementado
+* Todas as atividades planejadas foram implementadas.
+## Sprint Retrospective
 ### Problemas
 * Falta de Organização e Tempo
 * Falta de conhecimento em react native
