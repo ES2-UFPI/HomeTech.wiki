@@ -27,7 +27,7 @@
 | PB-2: Listagem de Serviço| Implementar tela(Front-end) com a Listagem de serviços disponíveis | [#3](https://github.com/ES2-UFPI/HomeTech/issues/4) | 3 | [Mikael](https://github.com/repplayy)| :black_square_button: |
 | PB-3: Formulário | Implementar tela do formulário de especificação do serviço(Cliente) | [#4](https://github.com/ES2-UFPI/HomeTech/issues/3) | 13 | [Jardielson](https://github.com/Jardielson-s)| :black_square_button: |
 
-##Avaliação de desempenho
+## Avaliação de desempenho
  Membro | Desempenho| Avaliação |
  |------------|----------|--------|
 | [Jardielson Silva](https://github.com/Jardielson-s) | Executou com êxito suas atividades. | 1.0
