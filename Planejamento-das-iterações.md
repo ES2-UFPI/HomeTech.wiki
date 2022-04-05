@@ -34,6 +34,11 @@
 [Mikael Lopes](https://github.com/repplayy) | Executou com êxito suas atividades. | 1.0
 [Thales Abdon](https://github.com/ThalesAbdon) | Executou com êxito suas atividades. | 1.0
 
-
+## Sprint Review
+### Problemas
+* Falta de Organização e Tempo
+* Falta de conhecimento em react native
+### Soluções
+* Durante o Sprint conseguimos estudar e melhorar a organização
 
 
