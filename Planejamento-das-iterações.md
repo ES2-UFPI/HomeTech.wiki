@@ -47,7 +47,6 @@
 
 ## Sprint Retrospectiva
 ### Problemas
-* Falta de Organização do Planejamento da split 
 * Falta de conhecimento em React Native
 ### Soluções
 * Durante o Sprint conseguimos estudar e melhorar a organização
