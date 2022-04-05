@@ -42,12 +42,13 @@
 * Implementar tela do formulário de especificação do serviço(Cliente)
 ### Implementado
 * Todas as atividades planejadas foram implementadas.
+* Algumas funcionalidades extras de usabilidade foram adicionadas (ordenação de itens e tab Navigation)
 
 
-## Sprint Retrospective
+## Sprint Retrospectiva
 ### Problemas
-* Falta de Organização e Tempo
-* Falta de conhecimento em react native
+* Falta de Organização do Planejamento da split 
+* Falta de conhecimento em React Native
 ### Soluções
 * Durante o Sprint conseguimos estudar e melhorar a organização
 
