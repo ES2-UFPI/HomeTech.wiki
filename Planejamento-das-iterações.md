@@ -42,8 +42,8 @@
 * Implementar tela do formulário de especificação do serviço(Cliente)
 ### Implementado
 * Todas as atividades planejadas foram implementadas.
-* Algumas funcionalidades extras foram feitas.
-* Todas as atividades planejadas foram implementadas.
+
+
 ## Sprint Retrospective
 ### Problemas
 * Falta de Organização e Tempo
