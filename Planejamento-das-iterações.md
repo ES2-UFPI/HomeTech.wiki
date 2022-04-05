@@ -36,12 +36,13 @@
 
 ## Sprint Review
 ### Planejado
-* Lista de serviços: Agora é possível ver a lista de serviços disponiveis e de sub-serviços
-* Ordenar: Agora é possível ordenar a lista por ordem alfabética
-* Filtrar: É possível filtrar os serviços.
-* Tab Navagation: Agora é possível usar uma Tab navagation, melhorando assim a usabilidade do nosso app 
-* Form: Foi criado a tela de formulário para preencher informações referentes ao serviço que será solicitado.
+* Implementar Lista de opções de serviço
+* Implementar Busca de opções de serviço
+* Implementar tela(Front-end) com a Listagem de serviços disponíveis
+* Implementar tela do formulário de especificação do serviço(Cliente)
 ### Implementado
+* Todas as atividades planejadas foram implementadas.
+* Algumas funcionalidades extras foram feitas.
 * Todas as atividades planejadas foram implementadas.
 ## Sprint Retrospective
 ### Problemas
