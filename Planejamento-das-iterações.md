@@ -79,8 +79,8 @@
 | PB-5: Realizar Cadastro | Implementar Input de Email e Senha da primeira tela de cadastro do técnico| [#11](https://github.com/ES2-UFPI/HomeTech/issues/2) | 1 | [Thales](https://github.com/ThalesAbdon)| :black_square_button: |
 | PB-5: Realizar Cadastro | Implementar Input de Dados Pessoais da  segunda tela de cadastro do técnico| [#12](https://github.com/ES2-UFPI/HomeTech/issues/2) | 2 | [Thales](https://github.com/ThalesAbdon)| :black_square_button: |
 | PB-5: Realizar Cadastro | Implementar Tela de escolha de categoria de serviço do técnico| [#13](https://github.com/ES2-UFPI/HomeTech/issues/2) | 3 | [Thales](https://github.com/ThalesAbdon)| :black_square_button: |
-| PB-5: Realizar Cadastro | Implementar Tela de Escolhas de serviços a serem prestados pelo técnico| [#14](https://github.com/ES2-UFPI/HomeTech/issues/2) | 5 | [Thales](https://github.com/ThalesAbdon)| :black_square_button: |
-| PB-5: Realizar Cadastro| Implementar o Back-end dos dados de cadastro do cliente | [#15](https://github.com/ES2-UFPI/HomeTech/issues/4) | 8 | [Jardielson](https://github.com/Jardielson-s)| :black_square_button: |
+| PB-5: Realizar Cadastro | Implementar Tela de Escolhas de serviços a serem prestados pelo técnico| [#14](https://github.com/ES2-UFPI/HomeTech/issues/2) | 5 | [Mikael](https://github.com/repplayy)| :black_square_button: |
+| PB-5: Realizar Cadastro| Implementar o Back-end dos dados de cadastro do cliente | [#15](https://github.com/ES2-UFPI/HomeTech/issues/4) | 8 | [Mikael](https://github.com/repplayy)| :black_square_button: |
 | PB-2: Listagem de Serviço| Implementar a integração dos serviços prestados pelos técnicos cadastrados com a listagem de serviço disponíveis para os clientes| [#16](https://github.com/ES2-UFPI/HomeTech/issues/4) | 13 | [Jardielson](https://github.com/Jardielson-s)| :black_square_button: |
 
 
