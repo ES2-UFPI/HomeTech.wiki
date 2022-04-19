@@ -60,7 +60,7 @@
    | Data de término | ??/??/2022 |
    | Total de pontos | 56 |
    | Duração | ?? dias |
-   | Líder | [Jardielson](https://github.com/Jardielson-s) |
+   | Líder | [Mikael ](https://github.com/repplayy) |
 ## Papéis
    | Papel | Nome | 
    |---|---|
