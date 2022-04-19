@@ -57,9 +57,9 @@
  Descrição | Valor | 
    |---|---|
    | Data de início | 19/04/2022 |
-   | Data de término | ??/??/2022 |
+   | Data de término | 28/04/2022 |
    | Total de pontos | 56 |
-   | Duração | ?? dias |
+   | Duração | 9 dias |
    | Líder | [Mikael ](https://github.com/repplayy) |
 ## Papéis
    | Papel | Nome | 
