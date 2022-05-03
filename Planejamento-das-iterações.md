@@ -93,6 +93,8 @@
 * Implementar mais serviços
 ### Implementado
 * Todas as atividades planejadas foram implementadas.
+* Opção, para o Técnico, de solicitação serviço
+* Tela de perfil dos usuários 
 
 
 ## Sprint Retrospectiva
