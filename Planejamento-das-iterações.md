@@ -84,6 +84,22 @@
 | PB-2: Listagem de Serviço| Implementar a integração dos serviços prestados pelos técnicos cadastrados com a listagem de serviço disponíveis para os clientes| [#16](https://github.com/ES2-UFPI/HomeTech/issues/4) | 13 | [Jardielson](https://github.com/Jardielson-s)| :black_square_button: |
 | PB-5: Realizar Cadastro | Implementar Multi-select no cadastro de Técnicos| [#17](https://github.com/ES2-UFPI/HomeTech/issues/2) | 5 | [Thales](https://github.com/ThalesAbdon)| :black_square_button: |
 
+## Sprint Review
+### Planejado
+* Implementar Tela de Início
+* Implementar Telas de Cadastros dos Usuários
+* Implementar Telas de Login
+* Implementar o Back-end de autenticação
+* Implementar mais serviços
+### Implementado
+* Todas as atividades planejadas foram implementadas.
 
 
+## Sprint Retrospectiva
+### Problemas
+* Falta de conhecimento em React Native
+* Tempo escasso devido outras atividades
+### Soluções
+* Durante o Sprint conseguimos estudar e melhorar o gerenciamento de tempo
+* Administrar melhor quais as funcionalidades principais 
 
