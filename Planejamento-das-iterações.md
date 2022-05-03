@@ -93,7 +93,6 @@
 * Implementar o Back-end de autenticação
 * Implementar mais serviços
 * Implementar tela Home Técnico
-* Testes
 ### Implementado
 * Todas as atividades planejadas foram implementadas ou parcialmente implementadas.
 * Opção, para o Técnico, de solicitação serviço
