@@ -58,9 +58,9 @@
  Descrição | Valor | 
    |---|---|
    | Data de início | 19/04/2022 |
-   | Data de término | 28/04/2022 |
+   | Data de término | 05/04/2022 |
    | Total de pontos | 56 |
-   | Duração | 9 dias |
+   | Duração | 14 dias |
    | Líder | [Mikael ](https://github.com/repplayy) |
 ## Papéis
    | Papel | Nome | 
@@ -93,11 +93,13 @@
 * Implementar o Back-end de autenticação
 * Implementar mais serviços
 * Implementar tela Home Técnico
+* Testes
 ### Implementado
 * Todas as atividades planejadas foram implementadas ou parcialmente implementadas.
 * Opção, para o Técnico, de solicitação serviço
 * Tela de perfil dos usuários 
 * Tela Home Técnico foi feito a base 
+* Testes básicos e iniciais individuais front e no back
 
 
 ## Sprint Retrospectiva
