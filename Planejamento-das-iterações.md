@@ -91,12 +91,12 @@
 * Implementar Telas de Login
 * Implementar o Back-end de autenticação
 * Implementar mais serviços
-* Implementar tela HomeTécnico
+* Implementar tela Home Técnico
 ### Implementado
 * Todas as atividades planejadas foram implementadas ou parcialmente implementadas.
 * Opção, para o Técnico, de solicitação serviço
 * Tela de perfil dos usuários 
-* Tela HomeTécnico foi feito a base 
+* Tela Home Técnico foi feito a base 
 
 
 ## Sprint Retrospectiva
