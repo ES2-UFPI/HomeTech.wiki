@@ -109,3 +109,28 @@
 * Durante o Sprint conseguimos estudar e melhorar o gerenciamento de tempo
 * Administrar melhor quais as funcionalidades principais 
 
+# 3º Split
+## Informações do Sprint
+ Descrição | Valor | 
+   |---|---|
+   | Data de início | 05/05/2022 |
+   | Data de término | 12/04/2022 |
+   | Total de pontos | ??? |
+   | Duração | 7 dias |
+   | Líder | [Jardielson Silva](https://github.com/Jardielson-s) |
+## Papéis
+   | Papel | Nome | 
+   |---|---|
+   | Desenvolvedor e Avaliador | [Thales Abdon](https://github.com/ThalesAbdon) |
+   | Desenvolvedor e Avaliador | [Jardielson Silva](https://github.com/Jardielson-s)|
+   | Desenvolvedor e Avaliador | [Mikael Lopes](https://github.com/repplayy) |
+## História planejada do Sprint
+   Item Backlog | Atividade| Issues | Pontos | Responsável | Finalizada |
+   |------------|----------|--------|--------|-------------|------------|
+| PB-7: Solicitações recebidas (Vistas pelo Técnico) | Implementar Front-end(base) da tela do Técnico | [#5](https://github.com/ES2-UFPI/HomeTech/issues/1) | 3 | [Mikael](https://github.com/repplayy)| :black_square_button: |
+| PB-7: Solicitações recebidas (Vistas pelo Técnico) | Implementar Back-end(base) da tela do Técnico | [#5](https://github.com/ES2-UFPI/HomeTech/issues/1) | 8 | [Mikael](https://github.com/repplayy)| :black_square_button: |
+| PB-8: Agenda do técnico | Implementar Front-end(base) da tela do Técnico | [#5](https://github.com/ES2-UFPI/HomeTech/issues/1) | 3 | [Mikael](https://github.com/repplayy)| :black_square_button: |
+| PB-8: Agenda do técnico | Implementar Back-end-end da tela do Técnico | [#5](https://github.com/ES2-UFPI/HomeTech/issues/1) | 8 | [Mikael](https://github.com/repplayy)| :black_square_button: |
+| PB-9: Criar perfil | Implementar Back-end-end do resultado de Perfil | [#5](https://github.com/ES2-UFPI/HomeTech/issues/1) | 8 | [Mikael](https://github.com/repplayy)| :black_square_button: |
+
+
