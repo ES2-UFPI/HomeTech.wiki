@@ -28,7 +28,7 @@ Podemos definir também outras techs e serviços que iremos utilizar para desenv
 * Heroku: servidor para implantação da API;
 * expo: Rodar código mobile;
 
-# Resulmo
+# Resumo
 Podemos resumir os principais pontos da arquitetura do HomeTech:
 * Arquitetura de camadas: Apresentação (Cliente), Negócio (Lógica) e Dados;
 * Uso de dois padrões de projeto:  Decarator e MVC;
