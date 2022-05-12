@@ -115,7 +115,7 @@
    |---|---|
    | Data de início | 05/05/2022 |
    | Data de término | 12/04/2022 |
-   | Total de pontos | ??? |
+   | Total de pontos | 32 |
    | Duração | 7 dias |
    | Líder | [Jardielson Silva](https://github.com/Jardielson-s) |
 ## Papéis
@@ -127,11 +127,35 @@
 ## História planejada do Sprint
    Item Backlog | Atividade| Issues | Pontos | Responsável | Finalizada |
    |------------|----------|--------|--------|-------------|------------|
-| PB-7: Solicitações recebidas (Vistas pelo Técnico) | Implementar Front-end(base) da tela do Técnico | [#5](https://github.com/ES2-UFPI/HomeTech/issues/1) | 3 | [Mikael](https://github.com/repplayy)| :black_square_button: |
-| PB-7: Solicitações recebidas (Vistas pelo Técnico) | Implementar Back-end(base) da tela do Técnico | [#5](https://github.com/ES2-UFPI/HomeTech/issues/1) | 8 | [Jardielson Silva](https://github.com/Jardielson-s)| :black_square_button: |
-| PB-8: CI/CD| Implementar CI/CD | [#5](https://github.com/ES2-UFPI/HomeTech/issues/41) | 5 | [Thales](https://github.com/ThalesAbdon)| :black_square_button: |
-| PB-8: Testes | Implementar Testes| [#5](https://github.com/ES2-UFPI/HomeTech/issues/41) | 8 | [Thales](https://github.com/ThalesAbdon)| :black_square_button: |
-| PB-9: Agendamento | Implementar agendamento por Data e Horário| [#5](https://github.com/ES2-UFPI/HomeTech/issues/41) | 8 | [Mikael Lopes](https://github.com/repplayy)| :black_square_button: |
+| PB-7: Solicitações recebidas (Vistas pelo Técnico) | Implementar armazenamento interno| [#5](https://github.com/ES2-UFPI/HomeTech/issues/1) | 8 | [Mikael](https://github.com/repplayy)| :white_check_mark: |
+| PB-7: Solicitações recebidas (Vistas pelo Técnico) | Implementar Front-end(base) da tela do Técnico | [#5](https://github.com/ES2-UFPI/HomeTech/issues/1) | 3 | [Jardielson Silva](https://github.com/Jardielson-s)| :white_check_mark: |
+| PB-8: CI/CD| Implementar CI/CD | [#5](https://github.com/ES2-UFPI/HomeTech/issues/41) | 5 | [Thales](https://github.com/ThalesAbdon)| :white_check_mark: |
+| PB-8: Testes | Implementar Testes| [#5](https://github.com/ES2-UFPI/HomeTech/issues/41) | 8 | [Thales](https://github.com/ThalesAbdon)| :white_check_mark: |
+| PB-9: Agendamento | Implementar agendamento por Data e Horário| [#5](https://github.com/ES2-UFPI/HomeTech/issues/41) | 8 | [Mikael Lopes](https://github.com/repplayy)| :white_check_mark: |
 
+## Sprint Review
+### Planejado
+* Implementar tela do Técnico
+* Implementar armazenamento interno
+* Implementar CI/CD
+* Implementar Testes
+* Implementar Agendamento por Data e horário
+
+### Implementado
+* Todas as atividades planejadas foram implementadas ou parcialmente implementadas.
+* Cliente pode escolher uma data e horário da sua escolha com os horários disponíveis retornados ao preencher o formulário
+* O técnico pode visualizar a solicitação de serviço 
+* Tela Home Técnico foi feito a base versão inicial
+* Testes básicos e iniciais individuais front e no back
+*CI/CD na branch master
+
+
+## Sprint Retrospectiva
+### Problemas
+* Falta de conhecimento em Bibliotecas React Native
+* Tempo escasso devido outras atividades
+### Soluções
+* Administrar melhor quais as funcionalidades principais 
+* Estudar mais 
 
 
