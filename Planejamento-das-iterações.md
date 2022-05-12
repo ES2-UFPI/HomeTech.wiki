@@ -128,9 +128,9 @@
 ## História planejada do Sprint
    Item Backlog | Atividade| Issues | Pontos | Responsável | Finalizada |
    |------------|----------|--------|--------|-------------|------------|
-| PB-7: Solicitações recebidas (Vistas pelo Técnico) | Implementar armazenamento interno| [#5](https://github.com/ES2-UFPI/HomeTech/issues/1) | 8 | [Mikael](https://github.com/repplayy)| :white_check_mark: |
+| PB-7: Solicitações recebidas (Vistas pelo Técnico) | Implementar armazenamento interno| [#18](https://github.com/ES2-UFPI/HomeTech/issues/30) | 8 | [Mikael](https://github.com/repplayy)| :white_check_mark: |
 | PB-7: Solicitações recebidas (Vistas pelo Técnico) | Implementar Front-end(base) da tela do Técnico | [#5](https://github.com/ES2-UFPI/HomeTech/issues/1) | 3 | [Jardielson Silva](https://github.com/Jardielson-s)| :white_check_mark: |
-| PB-8: CI/CD| Implementar CI/CD | [#5](https://github.com/ES2-UFPI/HomeTech/issues/41) | 5 | [Thales](https://github.com/ThalesAbdon)| :white_check_mark: |
+| PB-8: CI/CD| Implementar CI/CD | [#22](https://github.com/ES2-UFPI/HomeTech/issues/41) | 5 | [Thales](https://github.com/ThalesAbdon)| :white_check_mark: |
 | PB-8: Testes | Implementar Testes| [#5](https://github.com/ES2-UFPI/HomeTech/issues/41) | 8 | [Thales](https://github.com/ThalesAbdon)| :white_check_mark: |
 | PB-9: Agendamento | Implementar agendamento por Data e Horário| [#5](https://github.com/ES2-UFPI/HomeTech/issues/41) | 8 | [Mikael Lopes](https://github.com/repplayy)| :white_check_mark: |
 
