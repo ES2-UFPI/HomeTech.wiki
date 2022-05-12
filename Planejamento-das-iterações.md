@@ -149,7 +149,14 @@
 * Tela Home Técnico foi feito a base versão inicial
 * Testes básicos e iniciais individuais front e no back
 * CI/CD 
-
+## Test
+Membro| Test| Issue |
+   |---|---|---------|
+   | [Thales](https://github.com/ThalesAbdon) | login user with wrong credentials |[#9](https://github.com/ES2-UFPI/HomeTech/issues/18)|
+   | [Mikael](https://github.com/repplayy)| login user|[#9](https://github.com/ES2-UFPI/HomeTech/issues/18)|
+   | [Jardielson Silva](https://github.com/Jardielson-s)| create user |[#9](https://github.com/ES2-UFPI/HomeTech/issues/18)|
+   | [Jardielson Silva](https://github.com/Jardielson-s)| create user login |[#9](https://github.com/ES2-UFPI/HomeTech/issues/18)|
+   | [Mikael](https://github.com/repplayy)| teste renderinzação de telas do cliente |[#20](https://github.com/ES2-UFPI/HomeTech/issues/35)|
 
 ## Sprint Retrospectiva
 ### Problemas
