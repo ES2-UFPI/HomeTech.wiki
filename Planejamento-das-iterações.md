@@ -144,17 +144,17 @@
 
 ### Implementado
 * Todas as atividades planejadas foram implementadas ou parcialmente implementadas.
-* Cliente pode escolher uma data e horário da sua escolha com os horários disponíveis retornados ao preencher o formulário
+* Cliente pode agendar uma data e horário da sua escolha com os horários disponíveis retornados ao preencher o formulário
 * O técnico pode visualizar a solicitação de serviço 
 * Tela Home Técnico foi feito a base versão inicial
 * Testes básicos e iniciais individuais front e no back
-*CI/CD na branch master
+* CI/CD na branch master
 
 
 ## Sprint Retrospectiva
 ### Problemas
 * Falta de conhecimento em Bibliotecas React Native
-* Tempo escasso devido outras atividades
+* Tempo escasso devido a outras atividades e trabalho
 ### Soluções
 * Administrar melhor quais as funcionalidades principais 
 * Estudar mais 
