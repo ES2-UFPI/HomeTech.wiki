@@ -148,7 +148,7 @@
 * O técnico pode visualizar a solicitação de serviço 
 * Tela Home Técnico foi feito a base versão inicial
 * Testes básicos e iniciais individuais front e no back
-* CI/CD na branch master
+* CI/CD 
 
 
 ## Sprint Retrospectiva
