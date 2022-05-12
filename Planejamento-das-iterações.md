@@ -4,6 +4,7 @@
    |---|---|------|---------|
    | 23/03/2022 | 0.1 |Sprint 1|[Thales](https://github.com/ThalesAbdon)|
    | 19/04/2022 | 0.2 |Sprint 2|[Mikael](https://github.com/repplayy)|
+   | 05/05/2022 | 0.3 |Sprint 3|[Jardielson Silva](https://github.com/Jardielson-s)|
 # 1º Split
 ## Informações do Sprint
    Descrição | Valor | 
